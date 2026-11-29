@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 2560" width="1440" height="2560">
+<defs>
+ <radialGradient id="bg"><stop stop-color="#102b4b"/><stop offset=".58" stop-color="#081629"/><stop offset="1" stop-color="#030711"/></radialGradient>
+ <radialGradient id="aura"><stop stop-color="#20d8d0" stop-opacity=".32"/><stop offset=".55" stop-color="#5365ff" stop-opacity=".12"/><stop offset="1" stop-color="#050b18" stop-opacity="0"/></radialGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3de6d2"/><stop offset=".5" stop-color="#6f9cff"/><stop offset="1" stop-color="#bd82ff"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="32"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1440" height="2560" fill="url(#bg)"/>
+<ellipse cx="735" cy="1090" rx="620" ry="760" fill="url(#aura)" filter="url(#blur)"/>
+<g fill="none" stroke="url(#line)" stroke-width="2" opacity=".34">
+<path d="M735 1090 C 1140 500, 1190 1710, 735 1090 S 330 470, 735 1090 S 1140 1710, 735 1090" />
+<path d="M735 1090 C 1100 380, 1260 1620, 735 1090 S 370 560, 735 1090 S 1100 1800, 735 1090"/>
+<path d="M735 1090 C 1000 450, 1330 1530, 735 1090 S 470 650, 735 1090 S 1000 1730, 735 1090"/>
+<path d="M735 1090 C 1200 700, 1150 1500, 735 1090 S 270 700, 735 1090 S 1200 1500, 735 1090"/>
+<path d="M735 1090 C 950 300, 1370 1450, 735 1090 S 520 800, 735 1090 S 950 1880, 735 1090"/>
+<path d="M735 1090 C 1250 600, 1100 1700, 735 1090 S 220 500, 735 1090 S 1250 1700, 735 1090"/>
+</g>
+<g fill="none" stroke="#7edfea" stroke-width="1.5" opacity=".28">
+<ellipse cx="735" cy="1090" rx="150" ry="100"/>
+<ellipse cx="735" cy="1090" rx="205" ry="136" transform="rotate(8 735 1090)"/>
+<ellipse cx="735" cy="1090" rx="260" ry="172" transform="rotate(16 735 1090)"/>
+<ellipse cx="735" cy="1090" rx="315" ry="208" transform="rotate(24 735 1090)"/>
+<ellipse cx="735" cy="1090" rx="370" ry="244" transform="rotate(32 735 1090)"/>
+<ellipse cx="735" cy="1090" rx="425" ry="280" transform="rotate(40 735 1090)"/>
+<ellipse cx="735" cy="1090" rx="480" ry="316" transform="rotate(48 735 1090)"/>
+<ellipse cx="735" cy="1090" rx="535" ry="352" transform="rotate(56 735 1090)"/>
+</g>
+<g fill="none" stroke="#8bbcff" stroke-width="1" opacity=".2">
+<path d="M735 1090 L1250 770 M735 1090 L1260 930 M735 1090 L1275 1100 M735 1090 L1200 1300 M735 1090 L1090 1460 M735 1090 L900 1540 M735 1090 L560 1480 M735 1090 L350 1300 M735 1090 L200 1050 M735 1090 L280 800 M735 1090 L470 650 M735 1090 L700 520"/>
+</g>
+<g fill="#bcefff">
+<circle cx="120" cy="230" r="2"/><circle cx="310" cy="620" r="3"/><circle cx="1280" cy="440" r="2"/><circle cx="1110" cy="1580" r="4"/><circle cx="220" cy="1840" r="2"/><circle cx="980" cy="2020" r="2"/><circle cx="1320" cy="2260" r="3"/><circle cx="520" cy="350" r="2"/><circle cx="860" cy="710" r="2"/><circle cx="430" cy="2320" r="2"/>
+</g>
+<g filter="url(#glow)"><circle cx="735" cy="1090" r="8" fill="#d7ffff"/><circle cx="735" cy="1090" r="28" fill="none" stroke="#7cebe4" stroke-opacity=".65"/><circle cx="310" cy="620" r="4" fill="#bcefff"/><circle cx="1110" cy="1580" r="5" fill="#bcefff"/></g>
+<g fill="#b7d8ed" font-family="sans-serif" letter-spacing="7" opacity=".45" text-anchor="middle"><text x="720" y="2220" font-size="18">TIDAL GEOMETRY</text><text x="720" y="2260" font-size="11" letter-spacing="4">A STUDY IN HARMONIC MOTION</text></g>
+</svg>
